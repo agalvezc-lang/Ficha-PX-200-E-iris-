@@ -1,0 +1,605 @@
+<!DOCTYPE html><html lang="es"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#b0272c">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<title>Vespa P200E DN — Ficha técnica completa</title>
+<style>
+:root{--rojo:#b0272c;--rojo2:#8a1e22;--gris:#1a1516;--borde:#3c3234;--divisor:#312a2b;--surface:#241d1e;--surface2:#302627;--txt1:#f2eaea;--txt2:#c9bcbc;--txt3:#9c8b8b;--verde:#3a7d4f;--ambar:#b8842b}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:var(--gris);color:var(--txt1);line-height:1.5}
+header{background:linear-gradient(135deg,var(--rojo),var(--rojo2));padding:26px 18px 22px;text-align:center;box-shadow:0 3px 14px rgba(0,0,0,.4)}
+header h1{font-size:24px;letter-spacing:.5px}
+header .sub{font-size:12.5px;color:rgba(255,255,255,.85);margin-top:6px}
+header .badges{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:12px}
+header .badge{background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);border-radius:14px;padding:4px 11px;font-size:11px;font-weight:bold}
+main{max-width:760px;margin:0 auto;padding:0 16px 60px}
+section{margin-top:30px}
+section h2{color:#fff;background:var(--rojo);display:inline-block;padding:6px 16px;border-radius:6px 6px 0 0;font-size:14px;letter-spacing:.5px}
+.panel{background:var(--surface);border:1px solid var(--borde);border-radius:0 10px 10px 10px;padding:16px}
+.paleta-tag-wrap{margin-top:22px;display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+.paleta-tag{display:flex;align-items:center;gap:8px;background:var(--surface);border:1px solid var(--borde);color:var(--txt3);font-size:11.5px;padding:7px 13px;border-radius:14px;cursor:pointer;font-family:inherit}
+.paleta-tag:hover{border-color:var(--txt3);color:var(--txt2)}
+.paleta-swatch-activa{width:16px;height:16px;border-radius:50%;border:1px solid rgba(255,255,255,.18);flex-shrink:0;background:linear-gradient(135deg,var(--rojo),var(--rojo2))}
+.paleta-select{background:var(--surface2);border:1px solid var(--borde);color:var(--txt1);font-size:13px;padding:9px 12px;border-radius:8px;font-family:inherit;cursor:pointer;max-width:220px}
+.paleta-select:focus{outline:none;border-color:var(--rojo)}
+.paleta-select-oculto{display:none}
+.menu-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:4px}
+.menu-btn{background:var(--surface2);border:1px solid var(--borde);border-radius:10px;padding:16px 10px;text-align:center;cursor:pointer;color:var(--txt1);font-family:inherit;display:flex;flex-direction:column;align-items:center;gap:7px;font-size:12px;font-weight:600}
+.menu-btn .ico{font-size:23px}
+.menu-btn:hover{border-color:var(--rojo);color:#fff}
+.menu-btn .flecha{font-size:10px;color:var(--txt3);font-weight:normal}
+table.datos{width:100%;border-collapse:collapse;font-size:13px}
+table.datos tr{border-bottom:1px solid var(--divisor)}
+table.datos tr:last-child{border-bottom:none}
+table.datos td{padding:7px 4px;vertical-align:top}
+table.datos td:first-child{color:var(--txt3);width:42%}
+table.datos td:last-child{color:var(--txt1);font-weight:600}
+p.intro{color:var(--txt2);font-size:13px;line-height:1.7;margin-bottom:14px}
+p.nota{color:var(--txt3);font-size:11.5px;font-style:italic;margin-top:12px;line-height:1.6;border-top:1px dashed var(--borde);padding-top:10px}
+.subtitulo{color:var(--rojo);font-size:11px;letter-spacing:1px;text-transform:uppercase;margin:16px 0 8px;font-weight:bold}
+.subtitulo:first-child{margin-top:0}
+.versiones{display:grid;grid-template-columns:1fr;gap:10px;margin-top:6px}
+.version-card{background:var(--surface2);border:1px solid var(--borde);border-radius:8px;padding:11px 13px;font-size:12.5px}
+.version-card b{color:#fff;display:block;margin-bottom:4px;font-size:13px}
+table.torque{width:100%;border-collapse:collapse;font-size:12.5px}
+table.torque th{background:var(--surface2);color:var(--txt2);text-align:left;padding:8px 6px;font-size:10.5px;text-transform:uppercase;letter-spacing:.5px}
+table.torque td{padding:7px 6px;border-bottom:1px solid var(--divisor)}
+table.torque tr:last-child td{border-bottom:none}
+table.torque td:first-child{color:var(--txt1)}
+table.torque td.val{color:#fff;font-weight:bold;text-align:right;white-space:nowrap}
+table.torque td.valkgm{color:var(--txt3);text-align:right;white-space:nowrap;font-size:11px}
+.grupo-fila td{background:rgba(176,39,44,.15);color:var(--rojo)!important;font-weight:bold;font-size:10.5px;letter-spacing:.5px;text-transform:uppercase}
+.buscador-par{position:relative;margin-bottom:16px}
+.buscador-par input{width:100%;background:var(--surface2);border:1px solid var(--borde);color:var(--txt1);font-size:13.5px;padding:11px 34px 11px 14px;border-radius:8px;font-family:inherit}
+.buscador-par input:focus{outline:none;border-color:var(--rojo)}
+.buscador-par input::placeholder{color:var(--txt3)}
+.buscador-par .clear-btn{position:absolute;right:8px;top:50%;transform:translateY(-50%);background:none;border:none;color:var(--txt3);font-size:16px;cursor:pointer;padding:4px 8px;display:none}
+.buscador-par .clear-btn.show{display:block}
+.chips-par{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px}
+.chips-par button{background:var(--surface);border:1px solid var(--borde);color:var(--txt2);font-size:11px;padding:5px 11px;border-radius:14px;cursor:pointer;font-family:inherit}
+.chips-par button:hover,.chips-par button.activo{border-color:var(--rojo);color:#fff;background:rgba(176,39,44,.25)}
+.sin-resultados{color:var(--txt3);font-size:12.5px;font-style:italic;padding:14px 4px;text-align:center;display:none}
+tr.fila-oculta{display:none}
+.subtitulo.oculta{display:none}
+table.torque.oculta{display:none}
+p.intro.oculta{display:none}
+.fuente-oficial{display:inline-block;background:var(--verde);color:#fff;font-size:9px;font-weight:bold;padding:2px 7px;border-radius:8px;margin-left:6px;vertical-align:middle}
+.fuente-cruzada{display:inline-block;background:var(--ambar);color:#fff;font-size:9px;font-weight:bold;padding:2px 7px;border-radius:8px;margin-left:6px;vertical-align:middle}
+.aviso{background:rgba(176,39,44,.12);border:1px solid var(--rojo);border-radius:8px;padding:12px 14px;font-size:12px;color:var(--txt2);margin-bottom:16px}
+.aviso b{color:#fff}
+ul.lista{font-size:13px;color:var(--txt2);padding-left:20px;margin-top:4px}
+ul.lista li{margin-bottom:5px}
+.fuentes{font-size:11.5px;color:var(--txt3);line-height:1.9}
+.fuentes b{color:var(--txt2)}
+footer{text-align:center;color:var(--txt3);font-size:10.5px;padding:24px 16px;border-top:1px solid var(--divisor);margin-top:30px}
+.top-link{position:fixed;bottom:18px;right:18px;background:var(--rojo);color:#fff;width:42px;height:42px;border-radius:50%;display:flex;align-items:center;justify-content:center;text-decoration:none;font-size:18px;box-shadow:0 2px 10px rgba(0,0,0,.5)}
+.barra-volver{position:sticky;top:0;background:var(--gris);padding:calc(14px + env(safe-area-inset-top)) 16px 12px;z-index:10;border-bottom:1px solid var(--divisor);display:flex;align-items:center;gap:12px}
+.btn-volver{background:var(--surface2);border:1px solid var(--borde);color:var(--txt1);font-size:13px;padding:9px 18px;border-radius:8px;cursor:pointer;font-family:inherit;font-weight:600;flex-shrink:0}
+.btn-volver:hover{border-color:var(--rojo);color:#fff}
+.titulo-seccion-activa{font-size:13px;font-weight:600;color:var(--txt2)}
+#secciones{max-width:760px;margin:0 auto;padding:0 16px 60px}
+.seccion-detalle{display:none}
+.seccion-detalle.activa{display:block;margin-top:22px}
+</style>
+<script>
+var PALETAS={
+  rojo:{nombre:'Rojo Vespa',vars:{'--rojo':'#b0272c','--rojo2':'#8a1e22','--gris':'#1a1516','--borde':'#3c3234','--divisor':'#312a2b','--surface':'#241d1e','--surface2':'#302627','--txt1':'#f2eaea','--txt2':'#c9bcbc','--txt3':'#9c8b8b'}},
+  verde:{nombre:'Verde Vespa',vars:{'--rojo':'#2f7a4a','--rojo2':'#1f5c37','--gris':'#141a17','--borde':'#33403a','--divisor':'#293530','--surface':'#1e2622','--surface2':'#28332d','--txt1':'#eaf2ee','--txt2':'#bcc9c2','--txt3':'#8b9c94'}},
+  azul:{nombre:'Azul Marino',vars:{'--rojo':'#2a5f8a','--rojo2':'#1c4566','--gris':'#131a20','--borde':'#334352','--divisor':'#293440','--surface':'#1e2830','--surface2':'#28333c','--txt1':'#eaf0f2','--txt2':'#bcc7cc','--txt3':'#8b979c'}},
+  ambar:{nombre:'Ámbar Retro',vars:{'--rojo':'#b8742b','--rojo2':'#8f5920','--gris':'#1c1712','--borde':'#40342a','--divisor':'#332921','--surface':'#26201a','--surface2':'#332b22','--txt1':'#f2ece5','--txt2':'#c9bdb0','--txt3':'#9c8f7f'}},
+  claro:{nombre:'Claro',vars:{'--rojo':'#b0272c','--rojo2':'#8a1e22','--gris':'#f3eeea','--borde':'#ddd0cf','--divisor':'#e9dedb','--surface':'#ffffff','--surface2':'#f2eae7','--txt1':'#241d1e','--txt2':'#4a3f40','--txt3':'#7a6c6d'}}
+};
+function aplicarPaleta(clave,guardar){
+  var p=PALETAS[clave]||PALETAS.rojo;
+  Object.keys(p.vars).forEach(function(k){document.documentElement.style.setProperty(k,p.vars[k]);});
+  document.documentElement.setAttribute('data-paleta',clave);
+  var select=document.getElementById('paleta-select');
+  if(select) select.value=clave;
+  var swatch=document.getElementById('paleta-swatch-activa');
+  if(swatch) swatch.style.background='linear-gradient(135deg,'+p.vars['--rojo']+','+p.vars['--rojo2']+')';
+  if(guardar) localStorage.setItem('p200edn_paleta',clave);
+}
+(function(){
+  var g=localStorage.getItem('p200edn_paleta')||'rojo';
+  aplicarPaleta(g,false);
+})();
+</script>
+</head>
+<body>
+
+<header>
+<h1>🛵 VESPA P200E DN</h1>
+<div class="sub">Ficha técnica completa · MotoVespa S.A. (España) — predecesora directa de la Iris</div>
+<div class="badges">
+<span class="badge">198 cc · 2T</span>
+<span class="badge">12,4 CV</span>
+<span class="badge">Estátor FEMSA</span>
+<span class="badge">Frenos de tambor</span>
+</div>
+</header>
+
+<main id="inicio">
+
+<section id="menu-elementos">
+<h2>📖 Elementos de la ficha</h2>
+<div class="panel">
+<p class="intro" style="margin-bottom:10px">Toca un elemento para abrirlo. Un botón «← Volver» arriba te trae de vuelta a esta página.</p>
+<div class="menu-grid">
+<button type="button" class="menu-btn" onclick="abrirSeccion('identificacion','Identificación')"><span class="ico">🪪</span>Identificación</button>
+<button type="button" class="menu-btn" onclick="abrirSeccion('versiones','Versiones de fábrica')"><span class="ico">🔀</span>Versiones</button>
+<button type="button" class="menu-btn" onclick="abrirSeccion('motor','Motor')"><span class="ico">⚙️</span>Motor</button>
+<button type="button" class="menu-btn" onclick="abrirSeccion('transmision','Transmisión')"><span class="ico">🔗</span>Transmisión</button>
+<button type="button" class="menu-btn" onclick="abrirSeccion('electrico','Sistema eléctrico')"><span class="ico">⚡</span>Eléctrico</button>
+<button type="button" class="menu-btn" onclick="abrirSeccion('chasis','Chasis y ciclo')"><span class="ico">🏍️</span>Chasis y ciclo</button>
+<button type="button" class="menu-btn" onclick="abrirSeccion('depositos','Depósitos y capacidades')"><span class="ico">⛽</span>Depósitos</button>
+<button type="button" class="menu-btn" onclick="abrirSeccion('mantenimiento','Mantenimiento')"><span class="ico">🧰</span>Mantenimiento</button>
+<button type="button" class="menu-btn" onclick="abrirSeccion('pares','Pares de apriete')"><span class="ico">🔩</span>Pares de apriete</button>
+<button type="button" class="menu-btn" onclick="abrirSeccion('fuentes','Fuentes consultadas')"><span class="ico">📚</span>Fuentes</button>
+</div>
+</div>
+</section>
+
+<div class="paleta-tag-wrap">
+<button type="button" class="paleta-tag" id="paleta-tag" onclick="togglePaletaTag()">
+<span class="paleta-swatch-activa" id="paleta-swatch-activa"></span>
+🎨 Paleta de colores
+</button>
+<select class="paleta-select paleta-select-oculto" id="paleta-select" onchange="aplicarPaleta(this.value,true); togglePaletaTag(true)">
+<option value="rojo">Rojo Vespa</option>
+<option value="verde">Verde Vespa</option>
+<option value="azul">Azul Marino</option>
+<option value="ambar">Ámbar Retro</option>
+<option value="claro">Claro</option>
+</select>
+</div>
+
+<div class="aviso">
+<b>Sobre esta ficha:</b> la Vespa P200E DN comparte plataforma mecánica con la PX 200 E «Iris» que la sucedió (mismo motor de 198 cc, misma caja de 4 velocidades, mismos frenos de tambor en ambas ruedas), por lo que los datos de motor, transmisión, dimensiones y pares de apriete de esta ficha se han tomado de esa base común. Las diferencias propias de la DN — encendido/generador tipo <b>FEMSA</b> con regulador de 3 pines AC, intermitentes de serie (frente a la DS, que no los lleva), y la inexistencia de las variantes con mezclador automático y Elestart de la Iris — están corregidas y marcadas en sus apartados. Se ha contrastado con el manual de usuario oficial «Vespa P200E DN» (51 págs., con intermitentes) y el manual de taller de la P200E DN de 1983. Donde un dato no está confirmado específicamente para la DN se indica con nota, en vez de darlo por hecho.
+</div>
+
+</main>
+
+<div class="barra-volver" id="barra-volver" style="display:none">
+<button type="button" class="btn-volver" onclick="volverInicio()">← Volver</button>
+<span class="titulo-seccion-activa" id="titulo-seccion-activa"></span>
+</div>
+
+<div id="secciones">
+
+<section id="identificacion" class="seccion-detalle">
+<h2>Identificación</h2>
+<div class="panel">
+<table class="datos">
+<tr><td>Fabricante</td><td>MotoVespa S.A. (Madrid, España), bajo licencia Piaggio</td></tr>
+<tr><td>Gama</td><td>«DN» — predecesora directa de la PX 200 E «Iris» (1984); comparte motor, caja, frenos de tambor y óptica circular con ella <span class="fuente-cruzada">FUENTE CRUZADA</span></td></tr>
+<tr><td>Años de producción</td><td>Principios de los 80 hasta 1984, año en que es sustituida por la Iris (fecha exacta pendiente de confirmar contra el manual de taller de 1983) <span class="fuente-cruzada">FUENTE CRUZADA</span></td></tr>
+<tr><td>Manual de referencia</td><td>Manual de usuario «Vespa P200E DN» (51 págs., versión con intermitentes) y Manual de taller «Vespa CL 125/150 y P200E DN», edición de 1983</td></tr>
+<tr><td>Encendido/generador de serie</td><td>Estátor tipo <b>FEMSA</b> (a diferencia del estátor Ducati que monta la Iris posterior) — existieron también unidades de plataforma P200E DN con estátor tipo Ducati según recambio de posventa, pero la versión de serie tratada en esta ficha es la FEMSA</td></tr>
+<tr><td>Familia mecánica internacional</td><td>Equivalente a la Vespa P200E italiana (prefijo de chasis Piaggio VSX1T), misma familia que la P125X, la Iris y la TX 200</td></tr>
+<tr><td>Carga útil homologada</td><td>Piloto + pasajero + 10 kg de equipaje</td></tr>
+</table>
+</div>
+</section>
+
+<section id="versiones" class="seccion-detalle">
+<h2>Versiones de fábrica</h2>
+<div class="panel">
+<div class="versiones">
+<div class="version-card"><b>P200E DN</b>Versión única de fábrica. Mezcla gasolina-aceite manual al 2% en un único depósito. Arranque solo por pedal. Generador/estátor electrónico FEMSA. Equipo de intermitentes incorporado de serie — a diferencia de la P200E DS (sin intermitentes), que la precedió, la DN incluye siempre intermitentes de fábrica: es precisamente el rasgo que distingue a una de otra.</div>
+</div>
+<p class="intro">A diferencia de la Iris que la sucedió, la P200E DN no existe en versión con mezclador automático ni con motor de arranque («Elestart») — esos dos añadidos aparecen ya en la gama Iris. La DN se documenta aquí como versión única de fábrica, con estátor FEMSA e intermitentes de serie.</p>
+<p class="nota">El estátor FEMSA es precisamente el rasgo que distingue eléctricamente a la DN de la Iris (que monta Ducati); mecánicamente ambas comparten el mismo bloque motor de 198 cc y la misma caja de 4 velocidades.</p>
+</div>
+</section>
+
+<section id="motor" class="seccion-detalle">
+<h2>Motor</h2>
+<div class="panel">
+<div class="subtitulo">Datos principales</div>
+<table class="datos">
+<tr><td>Tipo</td><td>Monocilíndrico, 2 tiempos, distribución por válvula rotativa (disco rotante), 3 lumbreras de paso</td></tr>
+<tr><td>Diámetro x carrera</td><td>66,5 x 57 mm</td></tr>
+<tr><td>Cilindrada</td><td>197,97 cm³ (198 cc)</td></tr>
+<tr><td>Relación de compresión</td><td>1:8,8 (algunas fuentes de posventa citan 1:9,03 para el P200E genérico — ver nota)</td></tr>
+<tr><td>Potencia máxima</td><td>12,4 CV (según homologación española habitual para el 200; el manual MotoVespa no imprime la cifra en CV, solo prestaciones de uso)</td></tr>
+<tr><td>Velocidad máxima</td><td>≈110 km/h</td></tr>
+<tr><td>Pendiente máxima superable</td><td>42%</td></tr>
+<tr><td>Consumo (normas CUNA)</td><td>≈3 L/100 km</td></tr>
+<tr><td>Autonomía</td><td>≈260 km con depósito lleno</td></tr>
+<tr><td>Refrigeración</td><td>Forzada por ventilador centrífugo (aire)</td></tr>
+</table>
+
+<div class="subtitulo">Alimentación y encendido</div>
+<table class="datos">
+<tr><td>Carburador</td><td>Arbeo-Dell'Orto SI 24/24 E (con estrangulador de aire carburado)</td></tr>
+<tr><td>Alimentación</td><td>Por gravedad; mezcla gasolina-aceite manual al 2% en un único depósito — la P200E DN no existe en versión con mezclador automático</td></tr>
+<tr><td>Combustible</td><td>Gasolina de 90 N.O. (octanos)</td></tr>
+<tr><td>Aceite de mezcla</td><td>SAE 30 mineral puro no detergente (2T) — Repsol 2T o AGIP Super 2T SM homologado</td></tr>
+<tr><td>Encendido</td><td>Electrónico por descarga de condensador (CDI), bobina de A.T. incorporada, sin platinos ni piezas de desgaste mecánico</td></tr>
+<tr><td>Avance de encendido</td><td>23° ± 1 antes del P.M.S.</td></tr>
+<tr><td>Generador</td><td>Estátor tipo <b>FEMSA</b>, electrónico (CDI), montado sobre el volante magnético, con regulador de 3 pines en corriente alterna (AC) — sin batería, ya que la DN no existe en versión con motor de arranque eléctrico</td></tr>
+<tr><td>Bujía</td><td>Champion N.5 · equivalencias: Firestone F.21 · Bosch W225T1 (otras fuentes de posventa citan también Champion L86 / NGK B5ES para el P200E genérico)</td></tr>
+<tr><td>Distancia de electrodos</td><td>0,6 mm</td></tr>
+<tr><td>Silenciador de escape</td><td>Tipo combinado de absorción y expansión</td></tr>
+</table>
+<p class="nota">La relación de compresión y la potencia exacta varían ligeramente entre el manual de usuario Motovespa (que no imprime cifra de CV) y fichas técnicas de posventa/homologación posteriores (que citan 12,4 CV y compresión 1:9,03). Ambas cifras se mantienen aquí, señalando su origen, en vez de descartar una.</p>
+</div>
+</section>
+
+<section id="transmision" class="seccion-detalle">
+<h2>Transmisión</h2>
+<div class="panel">
+<table class="datos">
+<tr><td>Embrague</td><td>De discos múltiples; mando por palanca en el extremo izquierdo del manillar y transmisión por cable regulable</td></tr>
+<tr><td>Caja de cambios</td><td>4 velocidades con engranaje de toma continua; mando por puño giratorio izquierdo combinado con la palanca de embrague</td></tr>
+<tr><td>Transmisión final</td><td>Directa: la rueda trasera va montada directamente sobre el extremo del eje del cambio (sin cadena ni cardán)</td></tr>
+</table>
+<div class="subtitulo">Relación de transmisión motor-rueda (PX 200 E)</div>
+<table class="datos">
+<tr><td>1ª velocidad</td><td>1 / 13,42</td></tr>
+<tr><td>2ª velocidad</td><td>1 / 9,13</td></tr>
+<tr><td>3ª velocidad</td><td>1 / 6,32</td></tr>
+<tr><td>4ª velocidad</td><td>1 / 4,71</td></tr>
+</table>
+<p class="nota">La ficha oficial incluye también las relaciones del PX 150 E (1ª 1/15,38 · 2ª 1/10,46 · 3ª 1/7,24 · 4ª 1/5,39), modelo con el que la Iris comparte manual; se omiten aquí por no corresponder al 200. La caja de cambios de 4 velocidades y sus relaciones son idénticas entre la DN y la Iris al tratarse de la misma plataforma mecánica.</p>
+</div>
+</section>
+
+<section id="electrico" class="seccion-detalle">
+<h2>Sistema eléctrico</h2>
+<div class="panel">
+<table class="datos">
+<tr><td>Tensión nominal</td><td>12 V</td></tr>
+<tr><td>Faro delantero</td><td>Circular, proyector de 130 mm de diámetro, lámpara biluz (cruce/carretera) 25/25 W</td></tr>
+<tr><td>Piloto trasero</td><td>Posición/matrícula 5 W · Stop 10 W</td></tr>
+<tr><td>Intermitentes</td><td>4 lámparas (delanteras y traseras) de 21 W cada una</td></tr>
+<tr><td>Cuadro de instrumentos</td><td>Disposición en el capó del manillar: testigo de intermitentes a la izquierda, bombín de la llave de contacto en el centro, testigo de luces largas a la derecha, y en el hueco circular grande el velocímetro con cuentakilómetros integrado — no lleva ningún otro indicador ni testigo</td></tr>
+<tr><td>Bocina</td><td>Claxon de 12 V, activado desde el conmutador de luces</td></tr>
+<tr><td>Batería</td><td>No lleva — la P200E DN de serie no incorpora motor de arranque eléctrico, solo pedal (kick-start)</td></tr>
+<tr><td>Fusible</td><td>No aplica en la versión de serie, al no llevar circuito de carga de batería</td></tr>
+<tr><td>Regulador</td><td>Sí lleva — regulador de 3 pines en corriente alterna (AC), alimentado por el estátor FEMSA, para el sistema de luces y encendido</td></tr>
+<tr><td>Antirrobo</td><td>El contacto/llave de encendido está en el cabezón (no integrado en un bloqueo de dirección). El bloqueo de dirección es un elemento mecánico aparte, en la caña de dirección lado derecho — igual que en el Vespino — que solo impide mover el manillar, sin corte eléctrico de encendido asociado</td></tr>
+</table>
+</div>
+</section>
+
+<section id="chasis" class="seccion-detalle">
+<h2>Chasis y ciclo</h2>
+<div class="panel">
+<div class="subtitulo">Dimensiones y peso (manual oficial MotoVespa)</div>
+<table class="datos">
+<tr><td>Distancia entre ejes</td><td>1.235 mm</td></tr>
+<tr><td>Longitud máxima</td><td>1.760 mm</td></tr>
+<tr><td>Anchura máxima (en el manillar)</td><td>695 mm</td></tr>
+<tr><td>Altura máxima</td><td>1.110 mm</td></tr>
+<tr><td>Altura mínima al estribo</td><td>225 mm</td></tr>
+<tr><td>Radio mínimo de giro</td><td>1.650 mm</td></tr>
+<tr><td>Peso total en vacío</td><td>104 kg</td></tr>
+</table>
+<p class="nota">Fichas de posventa posteriores (50factory, motofichas) citan cifras algo distintas para la familia P200E/PX200 en general — p. ej. longitud ≈1.810 mm y peso en seco 108-118 kg — que corresponden a mediciones o series ligeramente distintas de la genérica PX200 italiana, no específicamente a la Iris española. Se mantienen aquí las cifras del manual oficial Motovespa por ser la fuente directa del modelo.</p>
+
+<div class="subtitulo">Chasis y carrocería</div>
+<table class="datos">
+<tr><td>Bastidor</td><td>Carrocería monocasco estampada en chapa de acero, de línea abierta y carenada</td></tr>
+<tr><td>Maletero</td><td>En el lado trasero del escudo, con tapa y cerradura antirrobo con llave</td></tr>
+<tr><td>Manillar</td><td>Fundido en aleación ligera, con tapa de plástico que integra el cuadro de instrumentos</td></tr>
+<tr><td>Sillín</td><td>Biplaza, basculante, con mando por pulsador y cerradura con llave</td></tr>
+<tr><td>Caballete</td><td>Central, de dos patas, con muelle de retroceso</td></tr>
+<tr><td>Rueda de repuesto</td><td>De serie en el lado izquierdo del bastidor, bajo protección de plástico y aleta, con tres fijaciones</td></tr>
+</table>
+
+<div class="subtitulo">Dirección y suspensiones</div>
+<table class="datos">
+<tr><td>Dirección</td><td>Por jaulas y pistas especiales; tubo de dirección unido al buje portarrueda delantera</td></tr>
+<tr><td>Suspensión delantera</td><td>Muelle helicoidal + amortiguador hidráulico</td></tr>
+<tr><td>Suspensión trasera</td><td>Muelle helicoidal + amortiguador hidráulico (motor basculante acoplado elásticamente al bastidor por el semicárter)</td></tr>
+</table>
+
+<div class="subtitulo">Frenos y ruedas</div>
+<table class="datos">
+<tr><td>Freno delantero</td><td>De expansión (tambor), accionado manualmente por la maneta derecha del manillar, transmisión por cable regulable</td></tr>
+<tr><td>Freno trasero</td><td>De expansión (tambor), accionado por pedal en el estribo derecho, transmisión por cable regulable</td></tr>
+<tr><td>Llantas</td><td>Estampadas de acero, intercambiables, 2.10"</td></tr>
+<tr><td>Neumáticos</td><td>3.50-10" (delante y detrás, intercambiables)</td></tr>
+<tr><td>Presión delantera</td><td>1,2 atm (kg/cm²)</td></tr>
+<tr><td>Presión trasera</td><td>1,75 atm solo con piloto · 3 atm con dos pasajeros</td></tr>
+</table>
+<p class="nota">Importante: la P200E DN monta <b>freno de tambor en ambas ruedas</b>, no de disco — igual que la Iris que la sucedió. El freno de disco delantero se introdujo mucho más adelante en la familia PX (a partir de la serie "PX Disco", 1998), por lo que no aplica a ninguno de estos dos modelos pese a que algunas fichas genéricas de "familia PX" en internet lo mencionen.</p>
+</div>
+</section>
+
+<section id="depositos" class="seccion-detalle">
+<h2>Depósitos y capacidades</h2>
+<div class="panel">
+<table class="datos">
+<tr><td>Depósito de gasolina</td><td>8 litros totales, de los cuales ≈2,1 L son reserva</td></tr>
+<tr><td>Grifo de gasolina</td><td>3 posiciones: «abierto» / «cerrado» / «reserva»</td></tr>
+<tr><td>Depósito de aceite (mezclador automático)</td><td>No aplica — la P200E DN no tiene versión con mezclador automático; ese depósito independiente lo introdujo más tarde la Iris</td></tr>
+<tr><td>Aceite de caja de cambios</td><td>Se rellena hasta rozar el orificio marcado «OLIO»; en cambio de aceite completo se introducen 250 g de aceite limpio</td></tr>
+<tr><td>Mezcla gasolina-aceite (versión sin mezclador)</td><td>2% — p. ej. 200 cc de aceite por cada 10 litros de gasolina (tabla completa de dosificación incluida en el manual para proporciones del 2%, 3% y 4%)</td></tr>
+</table>
+</div>
+</section>
+
+<section id="mantenimiento" class="seccion-detalle">
+<h2>Mantenimiento y lubricantes</h2>
+<div class="panel">
+<div class="subtitulo">Cada 4.000 km</div>
+<ul class="lista">
+<li>Desincrustar tubo de escape, culata, cabeza del pistón y lumbreras del cilindro</li>
+<li>Lubricar las palancas de mando y el selector del cambio (grasa lítica Grupo 8º CAMPSA o AGIP GR MU)</li>
+<li>Desmontar y limpiar el filtro de aire con gasolina pura, secar con aire comprimido</li>
+<li>Limpiar la bujía y reajustar la distancia de electrodos a 0,6 mm</li>
+<li>Verificar el nivel de aceite de la caja de cambios</li>
+</ul>
+<div class="subtitulo">Cada 8.000 km</div>
+<ul class="lista">
+<li>Sustituir por completo el aceite de la caja de cambios (SAE 30 o AGIP SIC 105)</li>
+<li>Engrasar las transmisiones flexibles (cables)</li>
+<li>Limpiar el filtro de aire en baño de gasolina y secar con aire comprimido</li>
+</ul>
+<div class="subtitulo">Tras los primeros 1.000 km (rodaje)</div>
+<ul class="lista">
+<li>Sustituir el aceite de la caja de cambios</li>
+<li>Comprobar el apriete de tuercas y tornillos, en particular ruedas, culata y carburador</li>
+</ul>
+<div class="subtitulo">Límites de velocidad durante el rodaje (primeros 2.000 km)</div>
+<table class="datos">
+<tr><td>1ª velocidad</td><td>hasta 35 km/h</td></tr>
+<tr><td>2ª velocidad</td><td>hasta 50 km/h</td></tr>
+<tr><td>3ª velocidad</td><td>hasta 65 km/h</td></tr>
+<tr><td>4ª velocidad</td><td>hasta 80 km/h</td></tr>
+</table>
+<p class="nota">Grasas de engrase del cojinete del tambor de freno delantero (equivalentes según el manual): Grasa Grupo 8º CAMPSA · Aguilas 80 Brugarcras · Perfeccil Apli 5 DR Francoil · AGIP GR M0.</p>
+</div>
+</section>
+
+<section id="pares" class="seccion-detalle">
+<h2>Pares de apriete (todos los tornillos y tuercas)</h2>
+<div class="panel">
+
+<div class="buscador-par">
+<input type="text" id="buscador-pares-input" placeholder="Buscar elemento… (ej. carburador, motor, plato magnético)" autocomplete="off">
+<button class="clear-btn" id="buscador-pares-clear" type="button" aria-label="Borrar búsqueda">✕</button>
+<div class="chips-par" id="chips-par">
+<button type="button" class="chip-par" data-term="motor">Motor</button>
+<button type="button" class="chip-par" data-term="carburador">Carburador</button>
+<button type="button" class="chip-par" data-term="plato magnético">Plato magnético</button>
+<button type="button" class="chip-par" data-term="embrague">Embrague</button>
+<button type="button" class="chip-par" data-term="cárter">Cárter</button>
+<button type="button" class="chip-par" data-term="culata">Cilindro / culata</button>
+<button type="button" class="chip-par" data-term="encendido">Encendido</button>
+<button type="button" class="chip-par" data-term="dirección">Dirección</button>
+<button type="button" class="chip-par" data-term="suspensión">Suspensión</button>
+<button type="button" class="chip-par" data-term="ruedas">Ruedas</button>
+</div>
+</div>
+
+<div class="subtitulo" id="subtitulo-oficial">Tabla oficial MotoVespa <span class="fuente-oficial">FUENTE OFICIAL</span></div>
+<p class="sin-resultados" id="sin-resultados-oficial">No hay pares de apriete de este elemento en la tabla oficial.</p>
+
+<table class="torque" id="tabla-oficial">
+<tr><th>Pieza</th><th>Kgm</th><th>Nm</th></tr>
+<tr class="grupo-fila"><td colspan="3">Grupo motor</td></tr>
+<tr data-tags="motor encendido estator plato magnetico volante magneto"><td>Tornillo fijación soporte de bobinas (estátor)</td><td class="valkgm">0,3 – 0,4</td><td class="val">2,9 – 3,9</td></tr>
+<tr data-tags="motor arranque kick-start kickstart pedal"><td>Tuerca fijación palanca de puesta en marcha (pedal kick-start)</td><td class="valkgm">2,3 – 2,6</td><td class="val">22,6 – 25,5</td></tr>
+<tr data-tags="motor embrague"><td>Tuerca fijación grupo embrague</td><td class="valkgm">4 – 4,5</td><td class="val">39,2 – 44,1</td></tr>
+<tr data-tags="motor cambio piñon transmision"><td>Tuerca fijación engranaje múltiple (piñón cambio)</td><td class="valkgm">3 – 3,5</td><td class="val">29,4 – 34,3</td></tr>
+<tr data-tags="motor volante plato magnetico magneto encendido"><td>Tuerca fijación volante (magnético)</td><td class="valkgm">6 – 6,5</td><td class="val">58,8 – 63,7</td></tr>
+<tr data-tags="motor carburador"><td>Tornillo fijación carburador</td><td class="valkgm">1,6 – 2</td><td class="val">15,7 – 19,6</td></tr>
+<tr data-tags="motor embrague"><td>Tornillos fijación tapa de embrague</td><td class="valkgm">0,6 – 0,8</td><td class="val">5,9 – 7,8</td></tr>
+<tr data-tags="motor culata cilindro"><td>Tuercas fijación culata</td><td class="valkgm">1,7 – 2,2</td><td class="val">16,7 – 21,6</td></tr>
+<tr data-tags="motor escape silenciador cilindro"><td>Racor del silenciador (unión al cilindro)</td><td class="valkgm">7,5 – 8</td><td class="val">73,5 – 78,5</td></tr>
+<tr class="grupo-fila"><td colspan="3">Grupo suspensión delantera</td></tr>
+<tr data-tags="suspension delantera direccion amortiguador"><td>Tuercas anclaje chapa amortiguador al tubo de dirección</td><td class="valkgm">2 – 2,7</td><td class="val">19,6 – 26,5</td></tr>
+<tr data-tags="suspension delantera amortiguador"><td>Tuerca fijación superior del amortiguador</td><td class="valkgm">3 – 4</td><td class="val">29,4 – 39,2</td></tr>
+<tr data-tags="suspension delantera amortiguador"><td>Tuerca fijación inferior del amortiguador</td><td class="valkgm">2 – 2,7</td><td class="val">19,6 – 26,5</td></tr>
+<tr class="grupo-fila"><td colspan="3">Grupo dirección</td></tr>
+<tr data-tags="direccion manillar cojinete"><td>Cazoleta del cojinete superior de dirección</td><td class="valkgm">0,6 – 0,7</td><td class="val">5,9 – 6,9</td></tr>
+<tr data-tags="direccion manillar cojinete"><td>Tuerca del cojinete superior de dirección</td><td class="valkgm">5 – 6</td><td class="val">49,0 – 58,8</td></tr>
+<tr data-tags="direccion manillar"><td>Tornillo fijación del manillar</td><td class="valkgm">3 – 4,4</td><td class="val">29,4 – 43,1</td></tr>
+<tr class="grupo-fila"><td colspan="3">Grupo suspensión trasera</td></tr>
+<tr data-tags="motor bastidor chasis suspension trasera"><td>Tornillo fijación motor al bastidor</td><td class="valkgm">6,1 – 7,5</td><td class="val">59,8 – 73,5</td></tr>
+<tr data-tags="suspension trasera amortiguador"><td>Tuerca fijación inferior del amortiguador trasero</td><td class="valkgm">1,3 – 2,3</td><td class="val">12,7 – 22,6</td></tr>
+<tr class="grupo-fila"><td colspan="3">Grupo ruedas</td></tr>
+<tr data-tags="rueda ruedas llanta trasera"><td>Tuerca fijación rueda trasera</td><td class="valkgm">7,5 – 9</td><td class="val">73,5 – 88,3</td></tr>
+<tr data-tags="rueda ruedas llanta llantas"><td>Tuercas fijación llantas (delantera y trasera)</td><td class="valkgm">2 – 2,7</td><td class="val">19,6 – 26,5</td></tr>
+<tr data-tags="rueda ruedas eje delantera"><td>Tuerca fijación eje rueda delantera</td><td class="valkgm">6 – 10</td><td class="val">58,8 – 98,1</td></tr>
+</table>
+<p class="intro" id="intro-oficial">Tabla «Pares de blocaje» impresa literalmente en el manual de usuario MotoVespa de la Iris (pág. 18), en Kgm. Se añade la conversión a Nm (1 kgm = 9,80665 Nm) entre paréntesis para uso con llaves dinamométricas actuales.</p>
+
+<div class="subtitulo" id="subtitulo-cruzada" style="margin-top:22px">Tabla cruzada — plataforma P200E/PX200/T5 <span class="fuente-cruzada">FUENTE CRUZADA</span></div>
+<p class="sin-resultados" id="sin-resultados-cruzada">No hay pares de apriete de este elemento en la tabla cruzada.</p>
+<table class="torque" id="tabla-cruzada">
+<tr><th>Pieza</th><th>lbf·ft</th><th>Nm</th></tr>
+<tr data-tags="motor culata cilindro"><td>Tuercas de culata (200, uso normal)</td><td class="valkgm">12 – 16</td><td class="val">16,3 – 21,7</td></tr>
+<tr data-tags="motor culata cilindro"><td>Tuercas de culata (200, motor preparado)</td><td class="valkgm">16 – 19</td><td class="val">21,7 – 25,8</td></tr>
+<tr data-tags="motor escape cilindro"><td>Tuerca del escape al puerto del cilindro</td><td class="valkgm">12 – 16</td><td class="val">16,3 – 21,7</td></tr>
+<tr data-tags="motor escape carter"><td>Tornillo del escape al cárter</td><td class="valkgm">25 – 35</td><td class="val">33,9 – 47,5</td></tr>
+<tr data-tags="motor carter semicarter"><td>Tuerca de fijación del cárter (semicárteres)</td><td class="valkgm">4,5 – 6</td><td class="val">6,1 – 8,1</td></tr>
+<tr data-tags="motor cambio selector marchas"><td>Tuerca de la caja del selector de marchas</td><td class="valkgm">8 – 10</td><td class="val">10,8 – 13,6</td></tr>
+<tr data-tags="motor carburador manguito"><td>Tuercas del manguito del carburador</td><td class="valkgm">10 – 13</td><td class="val">13,6 – 17,6</td></tr>
+<tr data-tags="motor encendido pickup pick-up plato magnetico volante"><td>Tornillo del pick-up (captador de encendido)</td><td class="valkgm">1,5 – 2</td><td class="val">2,0 – 2,7</td></tr>
+<tr data-tags="motor encendido estator plato magnetico volante"><td>Tornillos de la placa del estátor</td><td class="valkgm">2 – 3</td><td class="val">2,7 – 4,1</td></tr>
+<tr data-tags="motor arranque"><td>Tornillos del motor de arranque</td><td class="valkgm">7 – 9</td><td class="val">9,5 – 12,2</td></tr>
+<tr data-tags="motor ventilador refrigeracion plato magnetico volante"><td>Tornillos de la tapa del ventilador</td><td class="valkgm">6 – 7</td><td class="val">8,1 – 9,5</td></tr>
+<tr data-tags="motor bujia encendido"><td>Bujía, rosca corta</td><td class="valkgm">15 – 18</td><td class="val">20,3 – 24,4</td></tr>
+<tr data-tags="motor bujia encendido"><td>Bujía, rosca larga</td><td class="valkgm">18 – 21</td><td class="val">24,4 – 28,5</td></tr>
+<tr data-tags="direccion cojinete"><td>Tuerca inferior del cojinete superior de dirección</td><td class="valkgm">4,5 – 5</td><td class="val">6,1 – 6,8</td></tr>
+<tr data-tags="direccion cojinete"><td>Tuerca anillo superior del cojinete de dirección</td><td class="valkgm">36 – 44</td><td class="val">48,8 – 59,7</td></tr>
+</table>
+<p class="intro" id="intro-cruzada">Tabla de referencia recopilada por talleres especializados (Beedspeed/Vespa Motorsport) para toda la familia mecánica P125X-P200E, útil como <b>segunda referencia</b> para piezas que el manual de usuario de la Iris no detalla (bujía, escape, dirección superior, motor de arranque, filtros). Convertida de libras-pie (lbf·ft) a Nm (1 lbf·ft = 1,3558 Nm). Donde coincide con la tabla oficial de arriba, los valores son casi idénticos (p. ej. volante: 58,8-63,7 Nm oficial vs. 58,3-63,7 Nm aquí), lo que confirma la fiabilidad cruzada de ambas.</p>
+
+<p class="nota">La tabla cruzada incluye en su fuente original valores de freno de disco delantero (pinza, disco, bomba) que se han omitido aquí a propósito: tanto la P200E DN como la PX 200 E Iris montan freno de tambor en ambas ruedas y esas cifras no les son de aplicación (sí lo serían en un PX 200 «Disco» posterior a 1998). Todas las demás cifras de esta segunda tabla son genéricas de plataforma y pueden variar ligeramente respecto a la pieza original Motovespa según el fabricante del recambio; ante cualquier duda, prevalece siempre la tabla oficial superior.</p>
+<p class="nota">Recomendación general de un par de apriete no listado explícitamente por ninguna fuente consultada: aplicar siempre el criterio de "apretar hasta notar resistencia firme, sin forzar" y usar arandelas grower en las tuercas que las llevaban de fábrica, tal como indica el propio manual Motovespa junto a la tabla oficial.</p>
+</div>
+</section>
+
+<section id="fuentes" class="seccion-detalle">
+<h2>Fuentes consultadas</h2>
+<div class="panel">
+<p class="fuentes">
+<b>Fuente principal para los datos compartidos de plataforma:</b> MOTOVESPA, S.A. — Manual de instrucciones «Vespa PX 200 E / PX 150 E Iris», Publicaciones Técnicas, nº E.7413, modelo VP060, 3ª edición, Madrid, noviembre de 1985 (motor, transmisión, dimensiones, tabla de pares de apriete, mantenimiento, dosificación de mezcla — datos que la DN comparte al ser la misma base mecánica).<br><br>
+<b>Fuentes específicas de la P200E DN (pendientes de contraste línea a línea):</b><br>
+— Manual de usuario «Vespa P200E DN» (con intermitentes), 51 páginas.<br>
+— Manual de taller «Vespa CL 125/150 y P200E DN», edición de 1983.<br>
+— Manual de despiece «Vespa P200 DN», edición de 1984.<br>
+— Beltrán Motos / Motomanía Vigo (recambios) — confirman el estátor tipo FEMSA como pieza propia de la plataforma P200E DN/Iris, y la existencia también de estátor tipo Ducati en posventa para la misma familia.<br><br>
+<b>Fuentes cruzadas (posventa y talleres, familia P125X-P200E/T5):</b><br>
+— Beedspeed / Vespa Motorsport — "Recommended Torque Settings for Vespa".<br>
+— 50factory.com — fichas técnicas de posventa de la familia P200E/PX200.
+</p>
+<p class="nota">Esta ficha se ha elaborado adaptando la ficha ya contrastada de la PX 200 E Iris (mismo motor, caja y frenos), sustituyendo únicamente lo propio de la DN: estátor FEMSA, ausencia de mezclador/Elestart, ausencia de batería, grifo de gasolina de 3 posiciones y cuadro de instrumentos simplificado (solo cuentakilómetros y testigos de intermitentes/largas). Los datos de identificación específicos de la DN (años exactos de producción, matrículas de chasis y motor) no se han contrastado todavía contra el manual de usuario ni el de taller de la DN citados arriba — quedan marcados como fuente cruzada hasta hacerlo.</p>
+</div>
+</section>
+
+</div>
+<!-- /#secciones -->
+
+<footer>
+Vespa P200E DN · Ficha elaborada a partir de documentación técnica de fabricante y fuentes contrastadas de posventa.<br>
+No sustituye al manual de taller completo para operaciones de despiece o reparación mayor.
+</footer>
+
+<script id="script-pares">
+(function(){
+try{
+  var input = document.getElementById('buscador-pares-input');
+  var clearBtn = document.getElementById('buscador-pares-clear');
+  if(!input || !clearBtn) return;
+  var tablas = [
+    {table: document.getElementById('tabla-oficial'), sinResultados: document.getElementById('sin-resultados-oficial'), subtitulo: document.getElementById('subtitulo-oficial'), intro: document.getElementById('intro-oficial')},
+    {table: document.getElementById('tabla-cruzada'), sinResultados: document.getElementById('sin-resultados-cruzada'), subtitulo: document.getElementById('subtitulo-cruzada'), intro: document.getElementById('intro-cruzada')}
+  ];
+
+  function normaliza(str){
+    return str.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim();
+  }
+
+  function filtrar(){
+    var q = normaliza(input.value);
+    clearBtn.classList.toggle('show', q.length > 0);
+
+    tablas.forEach(function(t){
+      if(!t.table) return;
+      var filas = Array.prototype.slice.call(t.table.querySelectorAll('tr'));
+      var hayResultados = q === '';
+      var grupoActual = null;
+      var grupoTieneVisibles = false;
+
+      filas.forEach(function(fila){
+        if(fila.querySelector('th')) return; // fila de cabecera
+
+        if(fila.classList.contains('grupo-fila')){
+          if(grupoActual) grupoActual.classList.toggle('fila-oculta', q !== '' && !grupoTieneVisibles);
+          grupoActual = fila;
+          grupoTieneVisibles = false;
+          return;
+        }
+
+        var texto = normaliza(fila.textContent);
+        var tags = normaliza(fila.dataset.tags || '');
+        var coincide = q === '' || texto.indexOf(q) !== -1 || tags.split(' ').some(function(tag){ return tag && (tag.indexOf(q) !== -1 || q.indexOf(tag) !== -1 && tag.length > 2); });
+
+        fila.classList.toggle('fila-oculta', !coincide);
+        if(coincide){
+          hayResultados = true;
+          grupoTieneVisibles = true;
+        }
+      });
+      if(grupoActual) grupoActual.classList.toggle('fila-oculta', q !== '' && !grupoTieneVisibles);
+
+      if(t.sinResultados) t.sinResultados.style.display = (q !== '' && !hayResultados) ? 'block' : 'none';
+      if(t.table) t.table.classList.toggle('oculta', q !== '' && !hayResultados);
+      if(t.subtitulo) t.subtitulo.classList.toggle('oculta', q !== '' && !hayResultados);
+      if(t.intro) t.intro.classList.toggle('oculta', q !== '' && !hayResultados);
+    });
+  }
+
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip-par'));
+
+  input.addEventListener('input', function(){
+    chips.forEach(function(c){ c.classList.remove('activo'); });
+    filtrar();
+  });
+  clearBtn.addEventListener('click', function(){
+    input.value = '';
+    chips.forEach(function(c){ c.classList.remove('activo'); });
+    filtrar();
+    input.focus();
+  });
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      var yaActivo = chip.classList.contains('activo');
+      chips.forEach(function(c){ c.classList.remove('activo'); });
+      if(yaActivo){
+        input.value = '';
+      }else{
+        input.value = chip.dataset.term;
+        chip.classList.add('activo');
+      }
+      filtrar();
+    });
+  });
+
+  if(input.value.trim() !== '') filtrar();
+}catch(err){
+  console.error('Error en el buscador de pares de apriete:', err);
+}
+})();
+</script>
+
+<script>
+aplicarPaleta(localStorage.getItem('px200e_paleta') || 'rojo', false);
+
+function abrirSeccion(id, titulo){
+  try{
+    var origen = document.getElementById(id);
+    if(!origen) return;
+
+    var todas = document.querySelectorAll('.seccion-detalle');
+    for(var i=0;i<todas.length;i++){ todas[i].classList.remove('activa'); }
+    origen.classList.add('activa');
+
+    var inicio = document.getElementById('inicio');
+    if(inicio) inicio.style.display = 'none';
+
+    var barra = document.getElementById('barra-volver');
+    if(barra) barra.style.display = 'flex';
+
+    var tituloEl = document.getElementById('titulo-seccion-activa');
+    if(tituloEl) tituloEl.textContent = titulo;
+
+    window.scrollTo(0, 0);
+  }catch(err){
+    console.error('Error al abrir la sección:', err);
+  }
+}
+
+function volverInicio(){
+  document.querySelectorAll('.seccion-detalle').forEach(function(s){ s.classList.remove('activa'); });
+
+  var inicio = document.getElementById('inicio');
+  if(inicio) inicio.style.display = '';
+
+  var barra = document.getElementById('barra-volver');
+  if(barra) barra.style.display = 'none';
+
+  window.scrollTo(0, 0);
+}
+
+function togglePaletaTag(forzarCerrar){
+  var select = document.getElementById('paleta-select');
+  if(!select) return;
+  if(forzarCerrar === true){
+    select.classList.add('paleta-select-oculto');
+    return;
+  }
+  select.classList.toggle('paleta-select-oculto');
+  if(!select.classList.contains('paleta-select-oculto')) select.focus();
+}
+</script>
+</body></html>

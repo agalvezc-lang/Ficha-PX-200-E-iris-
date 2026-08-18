@@ -1,0 +1,78 @@
+<!DOCTYPE html><html lang="es"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Fichas técnicas Vespa · Enciclopedia Vespa PX200E</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#b0272c">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<style>
+:root{--rojo:#b0272c;--rojo2:#8a1e22;--gris:#1a1516;--borde:#3c3234;--surface:#241d1e;--surface2:#302627;--txt1:#f2eaea;--txt2:#c9bcbc;--txt3:#9c8b8b}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:var(--gris);color:var(--txt1);line-height:1.5;min-height:100vh}
+header{background:linear-gradient(135deg,var(--rojo),var(--rojo2));padding:36px 18px 30px;text-align:center;box-shadow:0 3px 14px rgba(0,0,0,.4)}
+header h1{font-size:24px;letter-spacing:.5px}
+header .sub{font-size:13px;color:rgba(255,255,255,.85);margin-top:8px}
+main{max-width:640px;margin:0 auto;padding:26px 16px 60px}
+.tarjeta{display:block;background:var(--surface);border:1px solid var(--borde);border-radius:12px;padding:20px 18px;margin-bottom:16px;text-decoration:none;color:inherit}
+.tarjeta:active{border-color:var(--rojo)}
+.tarjeta h2{color:#fff;font-size:17px;margin-bottom:6px;display:flex;align-items:center;gap:8px}
+.tarjeta p{color:var(--txt2);font-size:13px;line-height:1.6}
+.badges{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.badges span{background:var(--surface2);border:1px solid var(--borde);border-radius:12px;padding:3px 10px;font-size:10.5px;color:var(--txt3)}
+footer{text-align:center;color:var(--txt3);font-size:10.5px;padding:20px 16px 34px}
+#splash{position:fixed;inset:0;background:var(--gris) url('splash.jpg') center/cover no-repeat;z-index:999;display:flex;align-items:flex-end;justify-content:center;transition:opacity .5s ease}
+#splash.oculto{opacity:0;pointer-events:none}
+#splash .splash-sombra{position:absolute;inset:0;background:linear-gradient(to top,rgba(20,16,17,.92),rgba(20,16,17,.15) 55%);}
+#splash .splash-texto{position:relative;color:#fff;text-align:center;padding-bottom:48px;font-size:14px;letter-spacing:1px;text-shadow:0 2px 8px rgba(0,0,0,.6)}
+</style>
+</head>
+<body>
+
+<div id="splash">
+<div class="splash-sombra"></div>
+<div class="splash-texto">🛵 Ficha Técnica de Vespa</div>
+</div>
+
+<header>
+<h1>🛵 Enciclopedia Vespa PX200E</h1>
+<div class="sub">Fichas técnicas completas — familia mecánica P200E / PX200E</div>
+</header>
+
+<main>
+
+<a class="tarjeta" href="p200e-dn-ficha-1.html">
+<h2>🪪 Vespa P200E DN</h2>
+<p>Predecesora directa de la Iris. Estátor FEMSA con regulador de 3 pines AC, frenos de tambor en ambas ruedas, intermitentes de serie.</p>
+<div class="badges"><span>198 cc · 2T</span><span>12,4 CV</span><span>Estátor FEMSA</span><span>Frenos de tambor</span></div>
+</a>
+
+<a class="tarjeta" href="px200e-iris-ficha-5.html">
+<h2>🪪 Vespa PX 200 E «Iris»</h2>
+<p>Sucesora de la DN, 1984–1990. Generador Ducati, versiones con mezclador automático y arranque eléctrico (Elestart).</p>
+<div class="badges"><span>198 cc · 2T</span><span>12,4 CV</span><span>~110 km/h</span><span>104 kg</span></div>
+</a>
+
+</main>
+
+<footer>
+Fichas elaboradas a partir de documentación técnica de fabricante y fuentes contrastadas de posventa.<br>
+No sustituyen al manual de taller completo para operaciones de despiece o reparación mayor.
+</footer>
+
+<script>
+window.addEventListener('load', function(){
+  setTimeout(function(){
+    var s = document.getElementById('splash');
+    if (s) s.classList.add('oculto');
+  }, 1200);
+
+  if ('serviceWorker' in navigator){
+    navigator.serviceWorker.register('sw.js').catch(function(err){
+      console.error('Error registrando el service worker:', err);
+    });
+  }
+});
+</script>
+
+</body></html>

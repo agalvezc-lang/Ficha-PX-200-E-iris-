@@ -1,0 +1,27 @@
+{
+  "name": "Ficha Técnica de Vespa",
+  "short_name": "Ficha Vespa",
+  "description": "Fichas técnicas completas de la familia mecánica Vespa P200E / PX200E",
+  "id": "ficha-tecnica-vespa",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#1a1516",
+  "theme_color": "#b0272c",
+  "lang": "es",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
